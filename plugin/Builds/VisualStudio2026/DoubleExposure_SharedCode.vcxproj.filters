@@ -14,44 +14,41 @@
     <Filter Include="DoubleExposure\Source">
       <UniqueIdentifier>{2FC2F164-0B67-D104-4953-2F1F8278870C}</UniqueIdentifier>
     </Filter>
-    <Filter Include="DoubleExposure\stmlib\stmlib\algorithms">
-      <UniqueIdentifier>{2438D811-74CF-9D2D-A8C3-48272B675884}</UniqueIdentifier>
+    <Filter Include="DoubleExposure\stmlib\algorithms">
+      <UniqueIdentifier>{552A6E61-77B8-9A38-B2CB-8398E02CA96B}</UniqueIdentifier>
     </Filter>
-    <Filter Include="DoubleExposure\stmlib\stmlib\dsp">
-      <UniqueIdentifier>{EB9E3DF9-46A4-39BC-C3B7-FCAF6C698BBF}</UniqueIdentifier>
+    <Filter Include="DoubleExposure\stmlib\dsp">
+      <UniqueIdentifier>{62215195-CBEA-35B9-1F51-84FE2475BEB4}</UniqueIdentifier>
     </Filter>
-    <Filter Include="DoubleExposure\stmlib\stmlib\fft">
-      <UniqueIdentifier>{0E2CA94A-AE88-6C45-CB80-8A8662B9A1A7}</UniqueIdentifier>
+    <Filter Include="DoubleExposure\stmlib\fft">
+      <UniqueIdentifier>{7826414A-A4CA-EB85-8EE6-291B77570E5D}</UniqueIdentifier>
     </Filter>
-    <Filter Include="DoubleExposure\stmlib\stmlib\midi">
-      <UniqueIdentifier>{D05A6D55-2BD1-2C5D-6850-6D8A0E2DD714}</UniqueIdentifier>
+    <Filter Include="DoubleExposure\stmlib\midi">
+      <UniqueIdentifier>{7AB2A47D-6BFC-1906-1CF2-D43153ABCACE}</UniqueIdentifier>
     </Filter>
-    <Filter Include="DoubleExposure\stmlib\stmlib\programming\jtag">
-      <UniqueIdentifier>{65EAC94D-2DCC-04CF-E6E6-1F1AECDE5AAF}</UniqueIdentifier>
+    <Filter Include="DoubleExposure\stmlib\programming\jtag">
+      <UniqueIdentifier>{1B68CBA3-D884-F987-F23C-FF39146A5690}</UniqueIdentifier>
     </Filter>
-    <Filter Include="DoubleExposure\stmlib\stmlib\programming\serial">
-      <UniqueIdentifier>{328829C5-7096-DBBC-76DE-6D535A63C433}</UniqueIdentifier>
+    <Filter Include="DoubleExposure\stmlib\programming\serial">
+      <UniqueIdentifier>{0858A839-E0EE-D129-4149-5B2B021C2D0E}</UniqueIdentifier>
     </Filter>
-    <Filter Include="DoubleExposure\stmlib\stmlib\programming">
-      <UniqueIdentifier>{D566B9B2-2F49-9321-6009-534C57974440}</UniqueIdentifier>
+    <Filter Include="DoubleExposure\stmlib\programming">
+      <UniqueIdentifier>{21ADFFC8-CDB8-9FE7-B310-4364FB032EC3}</UniqueIdentifier>
     </Filter>
-    <Filter Include="DoubleExposure\stmlib\stmlib\system">
-      <UniqueIdentifier>{AD508F5A-8F0D-4FAB-A359-F9A22AD934C7}</UniqueIdentifier>
+    <Filter Include="DoubleExposure\stmlib\system">
+      <UniqueIdentifier>{C1DC5CA6-C27B-EC99-13EC-72B701DAE118}</UniqueIdentifier>
     </Filter>
-    <Filter Include="DoubleExposure\stmlib\stmlib\test">
-      <UniqueIdentifier>{6185E433-9B9E-4461-21A3-AF637A5B45CD}</UniqueIdentifier>
+    <Filter Include="DoubleExposure\stmlib\test">
+      <UniqueIdentifier>{7957B8D2-34E5-F5AF-FEB3-5F78DC9B77EF}</UniqueIdentifier>
     </Filter>
-    <Filter Include="DoubleExposure\stmlib\stmlib\tools">
-      <UniqueIdentifier>{CF261885-71B2-D8BB-760D-BE0F7754F6BA}</UniqueIdentifier>
+    <Filter Include="DoubleExposure\stmlib\tools">
+      <UniqueIdentifier>{70615AAA-5E48-F168-7B10-7E8111EED8F4}</UniqueIdentifier>
     </Filter>
-    <Filter Include="DoubleExposure\stmlib\stmlib\ui">
-      <UniqueIdentifier>{54B892E0-B41B-94A8-3187-47D12BBA58E9}</UniqueIdentifier>
+    <Filter Include="DoubleExposure\stmlib\ui">
+      <UniqueIdentifier>{DEC8FB1D-920C-C764-1486-632E76A7F900}</UniqueIdentifier>
     </Filter>
-    <Filter Include="DoubleExposure\stmlib\stmlib\utils">
-      <UniqueIdentifier>{5BE00177-8569-5412-B4D2-DD5AF13863DD}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="DoubleExposure\stmlib\stmlib">
-      <UniqueIdentifier>{266B4FD5-720C-1001-A389-2B69523757D5}</UniqueIdentifier>
+    <Filter Include="DoubleExposure\stmlib\utils">
+      <UniqueIdentifier>{32DCA0B9-F7F7-42C4-12E3-A9EFEC978EF3}</UniqueIdentifier>
     </Filter>
     <Filter Include="DoubleExposure\stmlib">
       <UniqueIdentifier>{374AD7B3-6D36-2CB1-55FF-B92705EC1413}</UniqueIdentifier>
@@ -881,16 +878,16 @@
       <Filter>DoubleExposure\Source</Filter>
     </ClCompile>
     <ClCompile Include="..\..\..\..\stmlib\stmlib\dsp\atan.cc">
-      <Filter>DoubleExposure\stmlib\stmlib\dsp</Filter>
+      <Filter>DoubleExposure\stmlib\dsp</Filter>
     </ClCompile>
     <ClCompile Include="..\..\..\..\stmlib\stmlib\dsp\units.cc">
-      <Filter>DoubleExposure\stmlib\stmlib\dsp</Filter>
+      <Filter>DoubleExposure\stmlib\dsp</Filter>
     </ClCompile>
     <ClCompile Include="..\..\..\..\stmlib\stmlib\system\system_clock.cc">
-      <Filter>DoubleExposure\stmlib\stmlib\system</Filter>
+      <Filter>DoubleExposure\stmlib\system</Filter>
     </ClCompile>
     <ClCompile Include="..\..\..\..\stmlib\stmlib\utils\random.cc">
-      <Filter>DoubleExposure\stmlib\stmlib\utils</Filter>
+      <Filter>DoubleExposure\stmlib\utils</Filter>
     </ClCompile>
     <ClCompile Include="..\..\..\external\JUCE\modules\juce_audio_basics\audio_play_head\juce_AudioPlayHead.cpp">
       <Filter>JUCE Modules\juce_audio_basics\audio_play_head</Filter>
@@ -5128,115 +5125,115 @@
       <Filter>DoubleExposure\Source</Filter>
     </ClInclude>
     <ClInclude Include="..\..\..\..\stmlib\stmlib\algorithms\note_stack.h">
-      <Filter>DoubleExposure\stmlib\stmlib\algorithms</Filter>
+      <Filter>DoubleExposure\stmlib\algorithms</Filter>
     </ClInclude>
     <ClInclude Include="..\..\..\..\stmlib\stmlib\algorithms\pattern_predictor.h">
-      <Filter>DoubleExposure\stmlib\stmlib\algorithms</Filter>
+      <Filter>DoubleExposure\stmlib\algorithms</Filter>
     </ClInclude>
     <ClInclude Include="..\..\..\..\stmlib\stmlib\algorithms\tiny_map.h">
-      <Filter>DoubleExposure\stmlib\stmlib\algorithms</Filter>
+      <Filter>DoubleExposure\stmlib\algorithms</Filter>
     </ClInclude>
     <ClInclude Include="..\..\..\..\stmlib\stmlib\algorithms\voice_allocator.h">
-      <Filter>DoubleExposure\stmlib\stmlib\algorithms</Filter>
+      <Filter>DoubleExposure\stmlib\algorithms</Filter>
     </ClInclude>
     <ClInclude Include="..\..\..\..\stmlib\stmlib\dsp\atan.h">
-      <Filter>DoubleExposure\stmlib\stmlib\dsp</Filter>
+      <Filter>DoubleExposure\stmlib\dsp</Filter>
     </ClInclude>
     <ClInclude Include="..\..\..\..\stmlib\stmlib\dsp\cosine_oscillator.h">
-      <Filter>DoubleExposure\stmlib\stmlib\dsp</Filter>
+      <Filter>DoubleExposure\stmlib\dsp</Filter>
     </ClInclude>
     <ClInclude Include="..\..\..\..\stmlib\stmlib\dsp\delay_line.h">
-      <Filter>DoubleExposure\stmlib\stmlib\dsp</Filter>
+      <Filter>DoubleExposure\stmlib\dsp</Filter>
     </ClInclude>
     <ClInclude Include="..\..\..\..\stmlib\stmlib\dsp\dsp.h">
-      <Filter>DoubleExposure\stmlib\stmlib\dsp</Filter>
+      <Filter>DoubleExposure\stmlib\dsp</Filter>
     </ClInclude>
     <ClInclude Include="..\..\..\..\stmlib\stmlib\dsp\filter.h">
-      <Filter>DoubleExposure\stmlib\stmlib\dsp</Filter>
+      <Filter>DoubleExposure\stmlib\dsp</Filter>
     </ClInclude>
     <ClInclude Include="..\..\..\..\stmlib\stmlib\dsp\hysteresis_filter.h">
-      <Filter>DoubleExposure\stmlib\stmlib\dsp</Filter>
+      <Filter>DoubleExposure\stmlib\dsp</Filter>
     </ClInclude>
     <ClInclude Include="..\..\..\..\stmlib\stmlib\dsp\hysteresis_quantizer.h">
-      <Filter>DoubleExposure\stmlib\stmlib\dsp</Filter>
+      <Filter>DoubleExposure\stmlib\dsp</Filter>
     </ClInclude>
     <ClInclude Include="..\..\..\..\stmlib\stmlib\dsp\limiter.h">
-      <Filter>DoubleExposure\stmlib\stmlib\dsp</Filter>
+      <Filter>DoubleExposure\stmlib\dsp</Filter>
     </ClInclude>
     <ClInclude Include="..\..\..\..\stmlib\stmlib\dsp\parameter_interpolator.h">
-      <Filter>DoubleExposure\stmlib\stmlib\dsp</Filter>
+      <Filter>DoubleExposure\stmlib\dsp</Filter>
     </ClInclude>
     <ClInclude Include="..\..\..\..\stmlib\stmlib\dsp\polyblep.h">
-      <Filter>DoubleExposure\stmlib\stmlib\dsp</Filter>
+      <Filter>DoubleExposure\stmlib\dsp</Filter>
     </ClInclude>
     <ClInclude Include="..\..\..\..\stmlib\stmlib\dsp\rsqrt.h">
-      <Filter>DoubleExposure\stmlib\stmlib\dsp</Filter>
+      <Filter>DoubleExposure\stmlib\dsp</Filter>
     </ClInclude>
     <ClInclude Include="..\..\..\..\stmlib\stmlib\dsp\sample_rate_converter.h">
-      <Filter>DoubleExposure\stmlib\stmlib\dsp</Filter>
+      <Filter>DoubleExposure\stmlib\dsp</Filter>
     </ClInclude>
     <ClInclude Include="..\..\..\..\stmlib\stmlib\dsp\units.h">
-      <Filter>DoubleExposure\stmlib\stmlib\dsp</Filter>
+      <Filter>DoubleExposure\stmlib\dsp</Filter>
     </ClInclude>
     <ClInclude Include="..\..\..\..\stmlib\stmlib\fft\shy_fft.h">
-      <Filter>DoubleExposure\stmlib\stmlib\fft</Filter>
+      <Filter>DoubleExposure\stmlib\fft</Filter>
     </ClInclude>
     <ClInclude Include="..\..\..\..\stmlib\stmlib\midi\midi.h">
-      <Filter>DoubleExposure\stmlib\stmlib\midi</Filter>
+      <Filter>DoubleExposure\stmlib\midi</Filter>
     </ClInclude>
     <ClInclude Include="..\..\..\..\stmlib\stmlib\system\flash_programming.h">
-      <Filter>DoubleExposure\stmlib\stmlib\system</Filter>
+      <Filter>DoubleExposure\stmlib\system</Filter>
     </ClInclude>
     <ClInclude Include="..\..\..\..\stmlib\stmlib\system\page_storage.h">
-      <Filter>DoubleExposure\stmlib\stmlib\system</Filter>
+      <Filter>DoubleExposure\stmlib\system</Filter>
     </ClInclude>
     <ClInclude Include="..\..\..\..\stmlib\stmlib\system\sector_storage_f4xx.h">
-      <Filter>DoubleExposure\stmlib\stmlib\system</Filter>
+      <Filter>DoubleExposure\stmlib\system</Filter>
     </ClInclude>
     <ClInclude Include="..\..\..\..\stmlib\stmlib\system\sector_storage_h7xx.h">
-      <Filter>DoubleExposure\stmlib\stmlib\system</Filter>
+      <Filter>DoubleExposure\stmlib\system</Filter>
     </ClInclude>
     <ClInclude Include="..\..\..\..\stmlib\stmlib\system\storage.h">
-      <Filter>DoubleExposure\stmlib\stmlib\system</Filter>
+      <Filter>DoubleExposure\stmlib\system</Filter>
     </ClInclude>
     <ClInclude Include="..\..\..\..\stmlib\stmlib\system\system_clock.h">
-      <Filter>DoubleExposure\stmlib\stmlib\system</Filter>
+      <Filter>DoubleExposure\stmlib\system</Filter>
     </ClInclude>
     <ClInclude Include="..\..\..\..\stmlib\stmlib\system\uid.h">
-      <Filter>DoubleExposure\stmlib\stmlib\system</Filter>
+      <Filter>DoubleExposure\stmlib\system</Filter>
     </ClInclude>
     <ClInclude Include="..\..\..\..\stmlib\stmlib\test\wav_writer.h">
-      <Filter>DoubleExposure\stmlib\stmlib\test</Filter>
+      <Filter>DoubleExposure\stmlib\test</Filter>
     </ClInclude>
     <ClInclude Include="..\..\..\..\stmlib\stmlib\ui\event_queue.h">
-      <Filter>DoubleExposure\stmlib\stmlib\ui</Filter>
+      <Filter>DoubleExposure\stmlib\ui</Filter>
     </ClInclude>
     <ClInclude Include="..\..\..\..\stmlib\stmlib\utils\buffer_allocator.h">
-      <Filter>DoubleExposure\stmlib\stmlib\utils</Filter>
+      <Filter>DoubleExposure\stmlib\utils</Filter>
     </ClInclude>
     <ClInclude Include="..\..\..\..\stmlib\stmlib\utils\crc32.h">
-      <Filter>DoubleExposure\stmlib\stmlib\utils</Filter>
+      <Filter>DoubleExposure\stmlib\utils</Filter>
     </ClInclude>
     <ClInclude Include="..\..\..\..\stmlib\stmlib\utils\dsp.h">
-      <Filter>DoubleExposure\stmlib\stmlib\utils</Filter>
+      <Filter>DoubleExposure\stmlib\utils</Filter>
     </ClInclude>
     <ClInclude Include="..\..\..\..\stmlib\stmlib\utils\gate_flags.h">
-      <Filter>DoubleExposure\stmlib\stmlib\utils</Filter>
+      <Filter>DoubleExposure\stmlib\utils</Filter>
     </ClInclude>
     <ClInclude Include="..\..\..\..\stmlib\stmlib\utils\murmurhash3.h">
-      <Filter>DoubleExposure\stmlib\stmlib\utils</Filter>
+      <Filter>DoubleExposure\stmlib\utils</Filter>
     </ClInclude>
     <ClInclude Include="..\..\..\..\stmlib\stmlib\utils\random.h">
-      <Filter>DoubleExposure\stmlib\stmlib\utils</Filter>
+      <Filter>DoubleExposure\stmlib\utils</Filter>
     </ClInclude>
     <ClInclude Include="..\..\..\..\stmlib\stmlib\utils\ring_buffer.h">
-      <Filter>DoubleExposure\stmlib\stmlib\utils</Filter>
+      <Filter>DoubleExposure\stmlib\utils</Filter>
     </ClInclude>
     <ClInclude Include="..\..\..\..\stmlib\stmlib\utils\stream_buffer.h">
-      <Filter>DoubleExposure\stmlib\stmlib\utils</Filter>
+      <Filter>DoubleExposure\stmlib\utils</Filter>
     </ClInclude>
     <ClInclude Include="..\..\..\..\stmlib\stmlib\stmlib.h">
-      <Filter>DoubleExposure\stmlib\stmlib</Filter>
+      <Filter>DoubleExposure\stmlib</Filter>
     </ClInclude>
     <ClInclude Include="..\..\..\external\JUCE\modules\juce_audio_basics\audio_play_head\juce_AudioPlayHead.h">
       <Filter>JUCE Modules\juce_audio_basics\audio_play_head</Filter>
@@ -10116,43 +10113,43 @@
       <Filter>DoubleExposure\Ressources</Filter>
     </None>
     <None Include="..\..\..\..\stmlib\stmlib\dsp\atan_approximations.py">
-      <Filter>DoubleExposure\stmlib\stmlib\dsp</Filter>
+      <Filter>DoubleExposure\stmlib\dsp</Filter>
     </None>
     <None Include="..\..\..\..\stmlib\stmlib\programming\jtag\erase_f0xx.cfg">
-      <Filter>DoubleExposure\stmlib\stmlib\programming\jtag</Filter>
+      <Filter>DoubleExposure\stmlib\programming\jtag</Filter>
     </None>
     <None Include="..\..\..\..\stmlib\stmlib\programming\jtag\erase_f4xx.cfg">
-      <Filter>DoubleExposure\stmlib\stmlib\programming\jtag</Filter>
+      <Filter>DoubleExposure\stmlib\programming\jtag</Filter>
     </None>
     <None Include="..\..\..\..\stmlib\stmlib\programming\jtag\erase_f10x.cfg">
-      <Filter>DoubleExposure\stmlib\stmlib\programming\jtag</Filter>
+      <Filter>DoubleExposure\stmlib\programming\jtag</Filter>
     </None>
     <None Include="..\..\..\..\stmlib\stmlib\programming\jtag\erase_f37x.cfg">
-      <Filter>DoubleExposure\stmlib\stmlib\programming\jtag</Filter>
+      <Filter>DoubleExposure\stmlib\programming\jtag</Filter>
     </None>
     <None Include="..\..\..\..\stmlib\stmlib\programming\jtag\erase_h7xx.cfg">
-      <Filter>DoubleExposure\stmlib\stmlib\programming\jtag</Filter>
+      <Filter>DoubleExposure\stmlib\programming\jtag</Filter>
     </None>
     <None Include="..\..\..\..\stmlib\stmlib\programming\serial\stm32loader.py">
-      <Filter>DoubleExposure\stmlib\stmlib\programming\serial</Filter>
+      <Filter>DoubleExposure\stmlib\programming\serial</Filter>
     </None>
     <None Include="..\..\..\..\stmlib\stmlib\programming\merge_hex.awk">
-      <Filter>DoubleExposure\stmlib\stmlib\programming</Filter>
+      <Filter>DoubleExposure\stmlib\programming</Filter>
     </None>
     <None Include="..\..\..\..\stmlib\stmlib\tools\__init__.py">
-      <Filter>DoubleExposure\stmlib\stmlib\tools</Filter>
+      <Filter>DoubleExposure\stmlib\tools</Filter>
     </None>
     <None Include="..\..\..\..\stmlib\stmlib\tools\resources_compiler.py">
-      <Filter>DoubleExposure\stmlib\stmlib\tools</Filter>
+      <Filter>DoubleExposure\stmlib\tools</Filter>
     </None>
     <None Include="..\..\..\..\stmlib\stmlib\LICENSE">
-      <Filter>DoubleExposure\stmlib\stmlib</Filter>
+      <Filter>DoubleExposure\stmlib</Filter>
     </None>
     <None Include="..\..\..\..\stmlib\stmlib\makefile.inc">
-      <Filter>DoubleExposure\stmlib\stmlib</Filter>
+      <Filter>DoubleExposure\stmlib</Filter>
     </None>
     <None Include="..\..\..\..\stmlib\stmlib\README.md">
-      <Filter>DoubleExposure\stmlib\stmlib</Filter>
+      <Filter>DoubleExposure\stmlib</Filter>
     </None>
     <None Include="..\..\..\external\JUCE\modules\juce_audio_devices\native\asio\LICENSE.txt">
       <Filter>JUCE Modules\juce_audio_devices\native\asio</Filter>
