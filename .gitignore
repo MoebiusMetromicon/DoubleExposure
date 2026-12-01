@@ -1,3 +1,4 @@
 pedal/build
 plugin/Builds/VisualStudio2026/x64
+plugin/Builds/VisualStudio2026/Win32
 plugin/Builds/VisualStudio2026/.vs
