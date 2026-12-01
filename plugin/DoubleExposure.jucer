@@ -62,98 +62,67 @@
             file="Source/PluginEditor.cpp"/>
       <FILE id="CKim1q" name="PluginEditor.h" compile="0" resource="0" file="Source/PluginEditor.h"/>
     </GROUP>
-    <GROUP id="{B5BF23A0-39AC-A79A-C691-E929F379C192}" name="stmlib">
-      <GROUP id="{71CF2B2A-674C-9895-2B4E-32F6685671B2}" name="algorithms">
-        <FILE id="sucmMg" name="note_stack.h" compile="0" resource="0" file="../../stmlib/stmlib/algorithms/note_stack.h"/>
-        <FILE id="NbtgIn" name="pattern_predictor.h" compile="0" resource="0"
-              file="../../stmlib/stmlib/algorithms/pattern_predictor.h"/>
-        <FILE id="gZxuwH" name="tiny_map.h" compile="0" resource="0" file="../../stmlib/stmlib/algorithms/tiny_map.h"/>
-        <FILE id="CbXQwB" name="voice_allocator.h" compile="0" resource="0"
-              file="../../stmlib/stmlib/algorithms/voice_allocator.h"/>
+    <GROUP id="{E1B06F0A-6889-1079-5F20-C83618600DF5}" name="stmlib">
+      <GROUP id="{C779061D-464B-C095-8CB9-DBDE602C0DCC}" name="algorithms">
+        <FILE id="kUwrn2" name="note_stack.h" compile="0" resource="0" file="../external/stmlib/algorithms/note_stack.h"/>
+        <FILE id="CIykzv" name="pattern_predictor.h" compile="0" resource="0"
+              file="../external/stmlib/algorithms/pattern_predictor.h"/>
+        <FILE id="CnJ6aC" name="tiny_map.h" compile="0" resource="0" file="../external/stmlib/algorithms/tiny_map.h"/>
+        <FILE id="br7vhK" name="voice_allocator.h" compile="0" resource="0"
+              file="../external/stmlib/algorithms/voice_allocator.h"/>
       </GROUP>
-      <GROUP id="{BBBE5B72-3623-A30F-E3EC-CA76F56FE637}" name="dsp">
-        <FILE id="u5HsI6" name="atan.cc" compile="1" resource="0" file="../../stmlib/stmlib/dsp/atan.cc"/>
-        <FILE id="gafDng" name="atan.h" compile="0" resource="0" file="../../stmlib/stmlib/dsp/atan.h"/>
-        <FILE id="xEaib3" name="atan_approximations.py" compile="0" resource="1"
-              file="../../stmlib/stmlib/dsp/atan_approximations.py"/>
-        <FILE id="X3dKSr" name="cosine_oscillator.h" compile="0" resource="0"
-              file="../../stmlib/stmlib/dsp/cosine_oscillator.h"/>
-        <FILE id="Vvu1SV" name="delay_line.h" compile="0" resource="0" file="../../stmlib/stmlib/dsp/delay_line.h"/>
-        <FILE id="nqAr99" name="dsp.h" compile="0" resource="0" file="../../stmlib/stmlib/dsp/dsp.h"/>
-        <FILE id="hp2gnS" name="filter.h" compile="0" resource="0" file="../../stmlib/stmlib/dsp/filter.h"/>
-        <FILE id="TThd2G" name="hysteresis_filter.h" compile="0" resource="0"
-              file="../../stmlib/stmlib/dsp/hysteresis_filter.h"/>
-        <FILE id="alCvUj" name="hysteresis_quantizer.h" compile="0" resource="0"
-              file="../../stmlib/stmlib/dsp/hysteresis_quantizer.h"/>
-        <FILE id="lY4Sw5" name="limiter.h" compile="0" resource="0" file="../../stmlib/stmlib/dsp/limiter.h"/>
-        <FILE id="vJQfpk" name="parameter_interpolator.h" compile="0" resource="0"
-              file="../../stmlib/stmlib/dsp/parameter_interpolator.h"/>
-        <FILE id="JBlDZ4" name="polyblep.h" compile="0" resource="0" file="../../stmlib/stmlib/dsp/polyblep.h"/>
-        <FILE id="jYxffZ" name="rsqrt.h" compile="0" resource="0" file="../../stmlib/stmlib/dsp/rsqrt.h"/>
-        <FILE id="JcqH6r" name="sample_rate_converter.h" compile="0" resource="0"
-              file="../../stmlib/stmlib/dsp/sample_rate_converter.h"/>
-        <FILE id="FH8Ji2" name="units.cc" compile="1" resource="0" file="../../stmlib/stmlib/dsp/units.cc"/>
-        <FILE id="bhaPCT" name="units.h" compile="0" resource="0" file="../../stmlib/stmlib/dsp/units.h"/>
+      <GROUP id="{26313969-350A-DAD7-EF31-AD2908928738}" name="dsp">
+        <FILE id="eHh80T" name="atan.cc" compile="1" resource="0" file="../external/stmlib/dsp/atan.cc"/>
+        <FILE id="JWMaj9" name="atan.h" compile="0" resource="0" file="../external/stmlib/dsp/atan.h"/>
+        <FILE id="JOnCFa" name="atan_approximations.py" compile="0" resource="1"
+              file="../external/stmlib/dsp/atan_approximations.py"/>
+        <FILE id="KdU3dE" name="cosine_oscillator.h" compile="0" resource="0"
+              file="../external/stmlib/dsp/cosine_oscillator.h"/>
+        <FILE id="Rm9fZx" name="delay_line.h" compile="0" resource="0" file="../external/stmlib/dsp/delay_line.h"/>
+        <FILE id="gCI7RF" name="dsp.h" compile="0" resource="0" file="../external/stmlib/dsp/dsp.h"/>
+        <FILE id="PnjCSy" name="filter.h" compile="0" resource="0" file="../external/stmlib/dsp/filter.h"/>
+        <FILE id="tVX56w" name="hysteresis_filter.h" compile="0" resource="0"
+              file="../external/stmlib/dsp/hysteresis_filter.h"/>
+        <FILE id="V2aB0G" name="hysteresis_quantizer.h" compile="0" resource="0"
+              file="../external/stmlib/dsp/hysteresis_quantizer.h"/>
+        <FILE id="eaYrNL" name="limiter.h" compile="0" resource="0" file="../external/stmlib/dsp/limiter.h"/>
+        <FILE id="wKCDgg" name="parameter_interpolator.h" compile="0" resource="0"
+              file="../external/stmlib/dsp/parameter_interpolator.h"/>
+        <FILE id="CZzakt" name="polyblep.h" compile="0" resource="0" file="../external/stmlib/dsp/polyblep.h"/>
+        <FILE id="u1frGh" name="rsqrt.h" compile="0" resource="0" file="../external/stmlib/dsp/rsqrt.h"/>
+        <FILE id="GsJVBc" name="sample_rate_converter.h" compile="0" resource="0"
+              file="../external/stmlib/dsp/sample_rate_converter.h"/>
+        <FILE id="H1xTKo" name="units.cc" compile="1" resource="0" file="../external/stmlib/dsp/units.cc"/>
+        <FILE id="E8xanS" name="units.h" compile="0" resource="0" file="../external/stmlib/dsp/units.h"/>
       </GROUP>
-      <GROUP id="{3E4D4787-1A74-693D-EA77-3D21B22985A8}" name="fft">
-        <FILE id="F3FbTT" name="shy_fft.h" compile="0" resource="0" file="../../stmlib/stmlib/fft/shy_fft.h"/>
+      <GROUP id="{A57693E3-6745-E11D-A970-F05C2B3AAD85}" name="fft">
+        <FILE id="oVAgMj" name="shy_fft.h" compile="0" resource="0" file="../external/stmlib/fft/shy_fft.h"/>
       </GROUP>
-      <GROUP id="{9C153650-84C0-45C1-F90C-C1DFF658166D}" name="midi">
-        <FILE id="AU2BVQ" name="midi.h" compile="0" resource="0" file="../../stmlib/stmlib/midi/midi.h"/>
+      <GROUP id="{6407B0E5-105C-1998-0555-1FF91F1FD0BF}" name="midi">
+        <FILE id="D4RxKG" name="midi.h" compile="0" resource="0" file="../external/stmlib/midi/midi.h"/>
       </GROUP>
-      <GROUP id="{13F3C0EE-3201-FF98-5630-3D12B59EC41E}" name="programming">
-        <GROUP id="{A5FCB12B-90A8-35CF-2C3E-9AA088E60298}" name="jtag">
-          <FILE id="hSbvPj" name="erase_f0xx.cfg" compile="0" resource="1" file="../../stmlib/stmlib/programming/jtag/erase_f0xx.cfg"/>
-          <FILE id="Vb0q7A" name="erase_f4xx.cfg" compile="0" resource="1" file="../../stmlib/stmlib/programming/jtag/erase_f4xx.cfg"/>
-          <FILE id="XyAElh" name="erase_f10x.cfg" compile="0" resource="1" file="../../stmlib/stmlib/programming/jtag/erase_f10x.cfg"/>
-          <FILE id="CF0BbW" name="erase_f37x.cfg" compile="0" resource="1" file="../../stmlib/stmlib/programming/jtag/erase_f37x.cfg"/>
-          <FILE id="iQ4N4A" name="erase_h7xx.cfg" compile="0" resource="1" file="../../stmlib/stmlib/programming/jtag/erase_h7xx.cfg"/>
-        </GROUP>
-        <GROUP id="{E6FB885E-296F-9568-3112-A9C2BA10CFC8}" name="serial">
-          <FILE id="RFVOPs" name="stm32loader.py" compile="0" resource="1" file="../../stmlib/stmlib/programming/serial/stm32loader.py"/>
-        </GROUP>
-        <FILE id="yE48YR" name="merge_hex.awk" compile="0" resource="1" file="../../stmlib/stmlib/programming/merge_hex.awk"/>
+      <GROUP id="{7A555FA3-CDF2-0D96-0499-7F11A2D449C0}" name="test">
+        <FILE id="DnySTX" name="wav_writer.h" compile="0" resource="0" file="../external/stmlib/test/wav_writer.h"/>
       </GROUP>
-      <GROUP id="{C3ED4BD7-FFCF-DB86-127B-BDD700DA2C67}" name="system">
-        <FILE id="w5uf58" name="flash_programming.h" compile="0" resource="0"
-              file="../../stmlib/stmlib/system/flash_programming.h"/>
-        <FILE id="QZQLVb" name="page_storage.h" compile="0" resource="0" file="../../stmlib/stmlib/system/page_storage.h"/>
-        <FILE id="rhTpnP" name="sector_storage_f4xx.h" compile="0" resource="0"
-              file="../../stmlib/stmlib/system/sector_storage_f4xx.h"/>
-        <FILE id="VEFUf3" name="sector_storage_h7xx.h" compile="0" resource="0"
-              file="../../stmlib/stmlib/system/sector_storage_h7xx.h"/>
-        <FILE id="xEEpvU" name="storage.h" compile="0" resource="0" file="../../stmlib/stmlib/system/storage.h"/>
-        <FILE id="YwMKqY" name="system_clock.cc" compile="1" resource="0" file="../../stmlib/stmlib/system/system_clock.cc"/>
-        <FILE id="qnfOJu" name="system_clock.h" compile="0" resource="0" file="../../stmlib/stmlib/system/system_clock.h"/>
-        <FILE id="Z2shvx" name="uid.h" compile="0" resource="0" file="../../stmlib/stmlib/system/uid.h"/>
+      <GROUP id="{27EAA716-1077-CC28-8F58-0ABBED160E73}" name="ui">
+        <FILE id="ha2b5T" name="event_queue.h" compile="0" resource="0" file="../external/stmlib/ui/event_queue.h"/>
       </GROUP>
-      <GROUP id="{14078B94-1ECC-2BA5-61EB-5503F63E20BD}" name="test">
-        <FILE id="VYDWMZ" name="wav_writer.h" compile="0" resource="0" file="../../stmlib/stmlib/test/wav_writer.h"/>
+      <GROUP id="{40CBE18C-23D5-6E5A-01E3-38CB0574CA27}" name="utils">
+        <FILE id="Iz79rz" name="buffer_allocator.h" compile="0" resource="0"
+              file="../external/stmlib/utils/buffer_allocator.h"/>
+        <FILE id="ZREonz" name="crc32.h" compile="0" resource="0" file="../external/stmlib/utils/crc32.h"/>
+        <FILE id="HN28qx" name="dsp.h" compile="0" resource="0" file="../external/stmlib/utils/dsp.h"/>
+        <FILE id="AEaxfW" name="gate_flags.h" compile="0" resource="0" file="../external/stmlib/utils/gate_flags.h"/>
+        <FILE id="pWOHxV" name="murmurhash3.h" compile="0" resource="0" file="../external/stmlib/utils/murmurhash3.h"/>
+        <FILE id="cQTs0E" name="random.cc" compile="1" resource="0" file="../external/stmlib/utils/random.cc"/>
+        <FILE id="VwAlLv" name="random.h" compile="0" resource="0" file="../external/stmlib/utils/random.h"/>
+        <FILE id="zwKdGO" name="ring_buffer.h" compile="0" resource="0" file="../external/stmlib/utils/ring_buffer.h"/>
+        <FILE id="skHhLD" name="stream_buffer.h" compile="0" resource="0" file="../external/stmlib/utils/stream_buffer.h"/>
       </GROUP>
-      <GROUP id="{43867B04-D72B-97F7-208B-E967791398A6}" name="tools">
-        <FILE id="DlpUdq" name="__init__.py" compile="0" resource="1" file="../../stmlib/stmlib/tools/__init__.py"/>
-        <FILE id="ZFApAS" name="resources_compiler.py" compile="0" resource="1"
-              file="../../stmlib/stmlib/tools/resources_compiler.py"/>
-      </GROUP>
-      <GROUP id="{1F543453-E42E-8754-A7A2-107D6F30A4CC}" name="ui">
-        <FILE id="r5Yzti" name="event_queue.h" compile="0" resource="0" file="../../stmlib/stmlib/ui/event_queue.h"/>
-      </GROUP>
-      <GROUP id="{BA11A0F0-9F06-A883-2E19-1858C9222722}" name="utils">
-        <FILE id="A5rFrf" name="buffer_allocator.h" compile="0" resource="0"
-              file="../../stmlib/stmlib/utils/buffer_allocator.h"/>
-        <FILE id="HKRZmz" name="crc32.h" compile="0" resource="0" file="../../stmlib/stmlib/utils/crc32.h"/>
-        <FILE id="AYAXFe" name="dsp.h" compile="0" resource="0" file="../../stmlib/stmlib/utils/dsp.h"/>
-        <FILE id="Gixhkw" name="gate_flags.h" compile="0" resource="0" file="../../stmlib/stmlib/utils/gate_flags.h"/>
-        <FILE id="mbdjDx" name="murmurhash3.h" compile="0" resource="0" file="../../stmlib/stmlib/utils/murmurhash3.h"/>
-        <FILE id="x3ZvNy" name="random.cc" compile="1" resource="0" file="../../stmlib/stmlib/utils/random.cc"/>
-        <FILE id="b2T4TC" name="random.h" compile="0" resource="0" file="../../stmlib/stmlib/utils/random.h"/>
-        <FILE id="vD4nw2" name="ring_buffer.h" compile="0" resource="0" file="../../stmlib/stmlib/utils/ring_buffer.h"/>
-        <FILE id="m96CqD" name="stream_buffer.h" compile="0" resource="0" file="../../stmlib/stmlib/utils/stream_buffer.h"/>
-      </GROUP>
-      <FILE id="ZrR9tL" name="LICENSE" compile="0" resource="1" file="../../stmlib/stmlib/LICENSE"/>
-      <FILE id="sljRPH" name="makefile.inc" compile="0" resource="1" file="../../stmlib/stmlib/makefile.inc"/>
-      <FILE id="ALMDeD" name="README.md" compile="0" resource="1" file="../../stmlib/stmlib/README.md"/>
-      <FILE id="yXCM3r" name="stmlib.h" compile="0" resource="0" file="../../stmlib/stmlib/stmlib.h"/>
+      <FILE id="RdtPbB" name="LICENSE" compile="0" resource="1" file="../external/stmlib/LICENSE"/>
+      <FILE id="PihjAi" name="makefile.inc" compile="0" resource="1" file="../external/stmlib/makefile.inc"/>
+      <FILE id="wlsOnQ" name="README.md" compile="0" resource="1" file="../external/stmlib/README.md"/>
+      <FILE id="zNJ7Cw" name="stmlib.h" compile="0" resource="0" file="../external/stmlib/stmlib.h"/>
     </GROUP>
   </MAINGROUP>
   <MODULES>

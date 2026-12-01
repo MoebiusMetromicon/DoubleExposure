@@ -41466,15 +41466,6 @@ const char* getNamedResource (const char* resourceNameUTF8, int& numBytes)
         case 0x82040d6e:  numBytes = 16780; return toggle_off_png;
         case 0x88c08314:  numBytes = 16999; return toggle_on_png;
         case 0xb9d0d1ed:  numBytes = 2326; return atan_approximations_py;
-        case 0xa8b47528:  numBytes = 1217; return erase_f0xx_cfg;
-        case 0x7c4d622c:  numBytes = 1217; return erase_f4xx_cfg;
-        case 0x62bdc3b1:  numBytes = 1217; return erase_f10x_cfg;
-        case 0xd87c268c:  numBytes = 1217; return erase_f37x_cfg;
-        case 0xeac26dad:  numBytes = 1236; return erase_h7xx_cfg;
-        case 0x83b2888a:  numBytes = 12779; return stm32loader_py;
-        case 0x6a7ccaca:  numBytes = 199; return merge_hex_awk;
-        case 0xd8b9efd8:  numBytes = 0; return __init___py;
-        case 0x4eea5a8f:  numBytes = 9064; return resources_compiler_py;
         case 0x34bc1021:  numBytes = 2746; return LICENSE;
         case 0x1f2ad689:  numBytes = 17351; return makefile_inc;
         case 0x64791dc8:  numBytes = 138; return README_md;
@@ -41505,15 +41496,6 @@ const char* namedResourceList[] =
     "toggle_off_png",
     "toggle_on_png",
     "atan_approximations_py",
-    "erase_f0xx_cfg",
-    "erase_f4xx_cfg",
-    "erase_f10x_cfg",
-    "erase_f37x_cfg",
-    "erase_h7xx_cfg",
-    "stm32loader_py",
-    "merge_hex_awk",
-    "__init___py",
-    "resources_compiler_py",
     "LICENSE",
     "makefile_inc",
     "README_md"
@@ -41539,15 +41521,6 @@ const char* originalFilenames[] =
     "toggle_off.png",
     "toggle_on.png",
     "atan_approximations.py",
-    "erase_f0xx.cfg",
-    "erase_f4xx.cfg",
-    "erase_f10x.cfg",
-    "erase_f37x.cfg",
-    "erase_h7xx.cfg",
-    "stm32loader.py",
-    "merge_hex.awk",
-    "__init__.py",
-    "resources_compiler.py",
     "LICENSE",
     "makefile.inc",
     "README.md"

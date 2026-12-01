@@ -62,33 +62,6 @@ namespace BinaryData
     extern const char*   atan_approximations_py;
     const int            atan_approximations_pySize = 2326;
 
-    extern const char*   erase_f0xx_cfg;
-    const int            erase_f0xx_cfgSize = 1217;
-
-    extern const char*   erase_f4xx_cfg;
-    const int            erase_f4xx_cfgSize = 1217;
-
-    extern const char*   erase_f10x_cfg;
-    const int            erase_f10x_cfgSize = 1217;
-
-    extern const char*   erase_f37x_cfg;
-    const int            erase_f37x_cfgSize = 1217;
-
-    extern const char*   erase_h7xx_cfg;
-    const int            erase_h7xx_cfgSize = 1236;
-
-    extern const char*   stm32loader_py;
-    const int            stm32loader_pySize = 12779;
-
-    extern const char*   merge_hex_awk;
-    const int            merge_hex_awkSize = 199;
-
-    extern const char*   __init___py;
-    const int            __init___pySize = 0;
-
-    extern const char*   resources_compiler_py;
-    const int            resources_compiler_pySize = 9064;
-
     extern const char*   LICENSE;
     const int            LICENSESize = 2746;
 
@@ -99,7 +72,7 @@ namespace BinaryData
     const int            README_mdSize = 138;
 
     // Number of elements in the namedResourceList and originalFileNames arrays.
-    const int namedResourceListSize = 30;
+    const int namedResourceListSize = 21;
 
     // Points to the start of a list of resource names.
     extern const char* namedResourceList[];

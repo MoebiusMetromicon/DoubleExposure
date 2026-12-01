@@ -145,10 +145,9 @@ OBJECTS_LV2_PLUGIN := \
 OBJECTS_SHARED_CODE := \
   $(JUCE_OBJDIR)/PluginProcessor_a059e380.o \
   $(JUCE_OBJDIR)/PluginEditor_94d4fb09.o \
-  $(JUCE_OBJDIR)/atan_a0582ca0.o \
-  $(JUCE_OBJDIR)/units_58f96e4d.o \
-  $(JUCE_OBJDIR)/system_clock_11e680f0.o \
-  $(JUCE_OBJDIR)/random_c0e4230d.o \
+  $(JUCE_OBJDIR)/atan_1bb3d7f.o \
+  $(JUCE_OBJDIR)/units_23f8794e.o \
+  $(JUCE_OBJDIR)/random_a685ac6c.o \
   $(JUCE_OBJDIR)/BinaryData_ce4232d4.o \
   $(JUCE_OBJDIR)/BinaryData2_fa243da8.o \
   $(JUCE_OBJDIR)/BinaryData3_fa325529.o \
@@ -302,22 +301,17 @@ $(JUCE_OBJDIR)/PluginEditor_94d4fb09.o: ../../Source/PluginEditor.cpp
 	@echo "Compiling PluginEditor.cpp"
 	$(V_AT)$(CXX) $(JUCE_CXXFLAGS) $(JUCE_CPPFLAGS_SHARED_CODE) $(JUCE_CFLAGS_SHARED_CODE) -o "$@" -c "$<"
 
-$(JUCE_OBJDIR)/atan_a0582ca0.o: ../../../../stmlib/stmlib/dsp/atan.cc
+$(JUCE_OBJDIR)/atan_1bb3d7f.o: ../../../external/stmlib/dsp/atan.cc
 	-$(V_AT)mkdir -p $(@D)
 	@echo "Compiling atan.cc"
 	$(V_AT)$(CXX) $(JUCE_CXXFLAGS) $(JUCE_CPPFLAGS_SHARED_CODE) $(JUCE_CFLAGS_SHARED_CODE) -o "$@" -c "$<"
 
-$(JUCE_OBJDIR)/units_58f96e4d.o: ../../../../stmlib/stmlib/dsp/units.cc
+$(JUCE_OBJDIR)/units_23f8794e.o: ../../../external/stmlib/dsp/units.cc
 	-$(V_AT)mkdir -p $(@D)
 	@echo "Compiling units.cc"
 	$(V_AT)$(CXX) $(JUCE_CXXFLAGS) $(JUCE_CPPFLAGS_SHARED_CODE) $(JUCE_CFLAGS_SHARED_CODE) -o "$@" -c "$<"
 
-$(JUCE_OBJDIR)/system_clock_11e680f0.o: ../../../../stmlib/stmlib/system/system_clock.cc
-	-$(V_AT)mkdir -p $(@D)
-	@echo "Compiling system_clock.cc"
-	$(V_AT)$(CXX) $(JUCE_CXXFLAGS) $(JUCE_CPPFLAGS_SHARED_CODE) $(JUCE_CFLAGS_SHARED_CODE) -o "$@" -c "$<"
-
-$(JUCE_OBJDIR)/random_c0e4230d.o: ../../../../stmlib/stmlib/utils/random.cc
+$(JUCE_OBJDIR)/random_a685ac6c.o: ../../../external/stmlib/utils/random.cc
 	-$(V_AT)mkdir -p $(@D)
 	@echo "Compiling random.cc"
 	$(V_AT)$(CXX) $(JUCE_CXXFLAGS) $(JUCE_CPPFLAGS_SHARED_CODE) $(JUCE_CFLAGS_SHARED_CODE) -o "$@" -c "$<"
