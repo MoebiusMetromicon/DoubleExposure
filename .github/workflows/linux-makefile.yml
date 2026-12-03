@@ -1,0 +1,30 @@
+name: C/C++ CI
+
+on:
+  push:
+    branches: [ "linux-build-workflow" ]
+  pull_request:
+    branches: [ "linux-build-workflow" ]
+
+env: 
+  MAKEFILE_PATH: ./plugin/Builds/LinuxMakefile
+
+jobs:
+  build:
+
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout
+      uses: actions/checkout@v4
+      with:
+        submodules: true
+
+    - name: configure
+      run: ${{env.MAKEFILE_PATH}}/configure
+
+    - name: make
+      run: ${{env.MAKEFILE_PATH}}/make
+
+    - name: List Folder
+      run: ls -R
