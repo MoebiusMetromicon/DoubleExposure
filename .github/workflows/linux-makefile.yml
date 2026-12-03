@@ -1,4 +1,4 @@
-name: C/C++ CI
+name: Linux Makefile
 
 on:
   push:
@@ -20,11 +20,14 @@ jobs:
       with:
         submodules: true
 
+    - name: Move
+      run: cd ${{env.MAKEFILE_PATH}}
+
     - name: configure
-      run: ${{env.MAKEFILE_PATH}}/configure
+      run: ./configure
 
     - name: make
-      run: ${{env.MAKEFILE_PATH}}/make
+      run: ./make
 
     - name: List Folder
       run: ls -R
