@@ -4,6 +4,8 @@ TARGET = DoubleExposure
 # Sources
 CPP_SOURCES = DoubleExposure.cpp
 
+OPT = -Os
+
 C_INCLUDES += -I../external
 C_INCLUDES += -I../shared
 
