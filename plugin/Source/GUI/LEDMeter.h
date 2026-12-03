@@ -18,7 +18,7 @@ using namespace juce;
 
 class LEDMeter : public Component, public Timer {
 public:
-    LEDMeter(int repaint_frequency_Hz, const float const * const core_out) :
+    LEDMeter(int repaint_frequency_Hz, const float* const core_out) :
         core_out(core_out)
     {
         setRepaintRate(repaint_frequency_Hz);
