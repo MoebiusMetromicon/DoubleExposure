@@ -37,3 +37,17 @@ jobs:
 
     - name: List Folder
       run: ls -R
+
+    - name: Upload VST3
+      uses: actions/upload-artifact@v7.0.2
+      with: 
+        name: DoubleExposure-Linux.vst3
+        path: ./plugin/Builds/LinuxMakefile/build/DoubleExposure.vst3
+        retention-days: 0
+
+    - name: Upload LV2
+      uses: actions/upload-artifact@v7.0.2
+      with: 
+        name: DoubleExposure-Linux.lv2
+        path: ./plugin/Builds/LinuxMakefile/build/DoubleExposure.lv2
+        retention-days: 0
