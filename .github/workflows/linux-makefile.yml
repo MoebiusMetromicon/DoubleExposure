@@ -23,11 +23,8 @@ jobs:
     - name: Move
       run: cd ${{env.MAKEFILE_PATH}}
 
-    - name: configure
-      run: ./configure
-
     - name: make
-      run: ./make
+      run: make
 
     - name: List Folder
       run: ls -R
