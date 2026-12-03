@@ -20,14 +20,8 @@ jobs:
       with:
         submodules: true
 
-    - name: Move
-      run: cd ${{env.MAKEFILE_PATH}}
-
-    - name: pwd
-      run: pwd
-
     - name: make
-      run: make
+      run: make -c ${{env.MAKEFILE_PATH}}
 
     - name: List Folder
       run: ls -R
