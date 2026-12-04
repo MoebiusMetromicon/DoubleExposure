@@ -81,7 +81,7 @@ public:
         *bypass = !bypass->get();
     }
 
-    const float const* getCoreRMS() const {
+    const float* getCoreRMS() const {
         return core.getCoreRMS();
     }
 
