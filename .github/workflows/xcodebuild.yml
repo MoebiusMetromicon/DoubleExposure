@@ -3,9 +3,9 @@ name: XCodeBuild
 
 on:
   push:
-    branches: [ mac-build-workdflow ]
+    branches: [ mac-build-workflow ]
   pull_request:
-    branches: [ mac-build-workdflow ]
+    branches: [ mac-build-workflow ]
   workflow_dispatch:
 
 env: 
