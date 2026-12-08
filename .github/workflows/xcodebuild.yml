@@ -18,16 +18,11 @@ jobs:
 
     steps:
       - name: Cache submodules
-        uses: actions/cache@V6
+        uses: actions/cache@v6
         id: cache-submodules
         with:
             path: ./external
             key: ${{ runner.os }}-external
-
-      - name: Checkout repository
-        uses: actions/checkout@v6
-        with: 
-            submodules: ${{!steps.cache-submodules.outputs.cache-hit}}
 
       - name: Select Xcode
         run: |
