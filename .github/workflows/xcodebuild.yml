@@ -37,20 +37,21 @@ jobs:
       - name: Get project info
         run: xcodebuild -list -project ${{env.PROJECT_PATH}}/DoubleExposure.xcodeproj
 
-    #   - name: Build project
-    #     run: |
-    #       xcodebuild \
-    #         -project ${{env.PROJECT_PATH}}/DoubleExposure.xcodeproj \
-    #         -scheme MyProject \
-    #         -configuration Release \
-    #         -sdk macosx \
-    #         -derivedDataPath build \
-    #         CODE_SIGNING_ALLOWED=NO \
-    #        build
+      - name: Build project
+        run: |
+          xcodebuild \
+            -project ${{env.PROJECT_PATH}}/DoubleExposure.xcodeproj \
+            -scheme All \
+            -configuration Release \
+            -sdk macosx \
+            -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO \
+           build
 
-    #   - name: Upload build artifacts
-    #     uses: actions/upload-artifact@v4
-    #     with:
-    #       name: macos-build
-    #       path: build/Build/Products/Release/
-    #       if-no-files-found: error
+      - name: Upload All
+        uses: actions/upload-artifact@v7.0.2
+        with:
+          name: DoubleExposure-OSX
+          path: build/Build/Products/Release
+          if-no-files-found: error
+          retention-days: 0
