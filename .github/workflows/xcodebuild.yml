@@ -1,0 +1,56 @@
+
+name: XCodeBuild
+
+on:
+  push:
+    branches: [ mac-build-workdflow ]
+  pull_request:
+    branches: [ mac-build-workdflow ]
+  workflow_dispatch:
+
+env: 
+    PROJECT_PATH: ./plugin/Builds/MacOSX
+
+jobs:
+  build:
+    name: Build Xcode Project
+    runs-on: macos-latest
+
+    steps:
+      - name: Cache submodules
+        uses: actions/cache@V6
+        id: cache-submodules
+        with:
+            path: ./external
+            key: ${{ runner.os }}-external
+
+      - name: Checkout repository
+        uses: actions/checkout@v6
+        with: 
+            submodules: ${{!steps.cache-submodules.outputs.cache-hit}}
+
+      - name: Select Xcode
+        run: |
+          sudo xcode-select -s /Applications/Xcode.app
+          xcodebuild -version
+
+      - name: Get project info
+        run: xcodebuild -list -project ${{env.PROJECT_PATH}}/DoubleExposure.xcodeproj
+
+    #   - name: Build project
+    #     run: |
+    #       xcodebuild \
+    #         -project ${{env.PROJECT_PATH}}/DoubleExposure.xcodeproj \
+    #         -scheme MyProject \
+    #         -configuration Release \
+    #         -sdk macosx \
+    #         -derivedDataPath build \
+    #         CODE_SIGNING_ALLOWED=NO \
+    #        build
+
+    #   - name: Upload build artifacts
+    #     uses: actions/upload-artifact@v4
+    #     with:
+    #       name: macos-build
+    #       path: build/Build/Products/Release/
+    #       if-no-files-found: error
