@@ -17,6 +17,11 @@ jobs:
     runs-on: macos-latest
 
     steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+        with: 
+            submodules: false
+            
       - name: Cache submodules
         uses: actions/cache@v6
         id: cache-submodules
@@ -24,10 +29,10 @@ jobs:
             path: ./external
             key: ${{ runner.os }}-external
 
-      - name: Checkout repository
-        uses: actions/checkout@v6
-        with: 
-            submodules: ${{!steps.cache-submodules.outputs.cache-hit}}
+      - name: Initialize submodules
+        run: |
+            git submodule sync --recursive
+            git submodule update --init --recursive
 
       - name: Select Xcode
         run: |
@@ -36,9 +41,6 @@ jobs:
 
       - name: Get project info
         run: xcodebuild -list -project ${{env.PROJECT_PATH}}/DoubleExposure.xcodeproj
-
-      - name: list files
-        run: ls -R
 
     #   - name: Build project
     #     run: |
