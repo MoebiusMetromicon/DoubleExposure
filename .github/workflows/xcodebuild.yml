@@ -41,7 +41,7 @@ jobs:
         run: |
           xcodebuild \
             -project ${{env.PROJECT_PATH}}/DoubleExposure.xcodeproj \
-            -scheme All \
+            -scheme DoubleExposure - All \
             -configuration Release \
             -sdk macosx \
             -derivedDataPath build \
