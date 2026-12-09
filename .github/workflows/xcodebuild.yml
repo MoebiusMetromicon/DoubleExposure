@@ -20,19 +20,19 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v6
         with: 
-            submodules: false
+            submodules: true
             
-      - name: Cache submodules
-        uses: actions/cache@v6
-        id: cache-submodules
-        with:
-            path: ./external
-            key: ${{ runner.os }}-external
+      #- name: Cache submodules
+      #  uses: actions/cache@v6
+      #  id: cache-submodules
+      #  with:
+      #      path: ./external
+      #      key: ${{ runner.os }}-external
 
-      - name: Initialize submodules
-        run: |
-            git submodule sync --recursive
-            git submodule update --init --recursive
+      #- name: Initialize submodules
+      #  run: |
+      #      git submodule sync --recursive
+      #      git submodule update --init --recursive
 
       - name: Select Xcode
         run: |
