@@ -22,12 +22,12 @@ jobs:
         with: 
             submodules: false
             
-      - name: Cache submodules
-        uses: actions/cache@v6
-        id: cache-submodules
-        with:
-            path: ./external
-            key: ${{ runner.os }}-external
+      #- name: Cache submodules
+      #  uses: actions/cache@v6
+      #  id: cache-submodules
+      #  with:
+      #      path: ./external
+      #      key: ${{ runner.os }}-external
 
       - name: Initialize submodules
         run: |
